@@ -17,9 +17,9 @@ Experiments are evaluated on the balanced **ArCyb** dataset (**4,140** manually 
 - `README.md` — Project documentation.
 
 ## Key Results (EF+LSA Representation)
-| Classifier | Accuracy | Precision | Recall | F1-Score |
+| Model | Acc | Prec | Rec | F1 |
 | :--- | :---: | :---: | :---: | :---: |
-| **MLP** (Best) | **94.81%** | **94.84%** | **94.81%** | **94.81%** |
+| **MLP** | 94.81% | 94.84% | 94.81% | 94.81% |
 | **SVM** | 94.44% | 94.47% | 94.44% | 94.44% |
 | **CatBoost** | 93.84% | 93.84% | 93.84% | 93.84% |
 | **RF** | 92.15% | 92.15% | 92.15% | 92.15% |
@@ -42,7 +42,7 @@ Experiments are evaluated on the balanced **ArCyb** dataset (**4,140** manually 
 **Affiliation:** Faculty of Computing and Information, Al-Baha University, Al-Baha 65779, Saudi Arabia.
 
 ## Funding & Acknowledgments
-This article is derived from a research grant funded by the Research, Development, and Innovation Authority (RDIA) — Kingdom of Saudi Arabia — Grant No. `12803-BAНА-2023-BU-R-3-1-EI-`.
+This article is derived from a research grant funded by the Research, Development, and Innovation Authority (RDIA) — Kingdom of Saudi Arabia — Grant No. `12803-BAHA-2023-BU-R-3-1-EI-`.
 
 ## Citation
 ```bibtex
