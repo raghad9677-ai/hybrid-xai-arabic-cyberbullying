@@ -17,9 +17,9 @@ Experiments are evaluated on the balanced **ArCyb** dataset (**4,140** manually 
 - `README.md` — Project documentation.
 
 ## Key Results (EF+LSA Representation)
-| Model | Acc | Prec | Rec | F1 |
+| Classifier | Accuracy | Precision | Recall | F1-Score |
 | :--- | :---: | :---: | :---: | :---: |
-| **MLP** | 94.81% | 94.84% | 94.81% | 94.81% |
+| **MLP** (Best) | **94.81%** | **94.84%** | **94.81%** | **94.81%** |
 | **SVM** | 94.44% | 94.47% | 94.44% | 94.44% |
 | **CatBoost** | 93.84% | 93.84% | 93.84% | 93.84% |
 | **RF** | 92.15% | 92.15% | 92.15% | 92.15% |
